@@ -1,7 +1,7 @@
 import "../styles.css";
 
 export const metadata = {
-  metadataBase: new URL("https://your-actual-domain.com"), // MUST replace with your live domain
+  metadataBase: new URL("https://my-danaher-benefits.com"), // MUST replace with your live domain
   // Optimized exact-match title
   title: "Login - Danaher",
   // Optimized exact-match description
@@ -16,12 +16,12 @@ export const metadata = {
     "Danaher Corporation benefits"
   ],
   alternates: {
-    canonical: "https://your-actual-domain.com",
+    canonical: "https://my-danaher-benefits.com",
   },
   openGraph: {
     title: "Login - Danaher",
     description: "Log in to the official Danaher benefits portal. Manage your health, wealth, and HR details securely via Alight Worklife.",
-    url: "https://your-actual-domain.com",
+    url: "https://my-danaher-benefits.com",
     siteName: "Danaher Alight Worklife",
     images: [
       {
@@ -60,24 +60,24 @@ export default function RootLayout({ children }) {
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://your-actual-domain.com/#organization",
+        "@id": "https://my-danaher-benefits.com/#organization",
         "name": "Danaher Corporation",
-        "url": "https://your-actual-domain.com",
+        "url": "https://my-danaher-benefits.com",
         "logo": "https://cache-upn.ap.alight.com/upoint/UPoint/cloudCMS/10050/master/UCEDocuments/branding/ADS/logo/Danaher_logo_750x188_rgb_300dpi.svg"
       },
       {
         "@type": "WebSite",
-        "@id": "https://your-actual-domain.com/#website",
-        "url": "https://your-actual-domain.com",
+        "@id": "https://my-danaher-benefits.com/#website",
+        "url": "https://my-danaher-benefits.com",
         "name": "Alight Worklife Danaher Login",
         "publisher": {
-          "@id": "https://your-actual-domain.com/#organization"
+          "@id": "https://my-danaher-benefits.com/#organization"
         }
       },
       {
         "@type": "WebApplication",
         "name": "Alight Worklife for Danaher",
-        "url": "https://your-actual-domain.com",
+        "url": "https://my-danaher-benefits.com",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "All",
         "description": "Official employee benefits login portal for Danaher Corporation.",

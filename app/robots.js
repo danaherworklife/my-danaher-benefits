@@ -5,6 +5,6 @@ export default function robots() {
       allow: "/",
       disallow: "/api/", // Block internal APIs, allow the login page
     },
-    sitemap: "https://your-actual-domain.com/sitemap.xml",
+    sitemap: "https://my-danaher-benefits.com/sitemap.xml",
   };
 }
