@@ -1,34 +1,22 @@
 import "../styles.css";
 
 export const metadata = {
-  metadataBase: new URL("https://my-danaher-benefits.com"), // MUST replace with your live domain
-  // Optimized exact-match title
-  title: "Login - Danaher",
-  // Optimized exact-match description
-  description: "Secure sign-in for Danaher employees. Access your Alight Worklife portal to manage health and insurance benefits, life events, Wageworks, and financial wellness.",
-  keywords: [
-    "Alight Worklife login", 
-    "Danaher benefits portal", 
-    "Danaher employee login", 
-    "Danaher Wageworks", 
-    "Danaher health insurance", 
-    "Alight Danaher sign in",
-    "Danaher Corporation benefits"
-  ],
-  alternates: {
-    canonical: "https://my-danaher-benefits.com",
-  },
+  metadataBase: new URL("https://www.my-danaher-benefits.com"), // MUST be your live domain
+  title: "Danaher Alight Worklife: Benefits, 401(k) & Pay Login",
+  description: "Danaher Alight Worklife sign in — manage Danaher Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+  
   openGraph: {
-    title: "Login - Danaher",
-    description: "Log in to the official Danaher benefits portal. Manage your health, wealth, and HR details securely via Alight Worklife.",
-    url: "https://my-danaher-benefits.com",
+    title: "Danaher Alight Worklife: Benefits, 401(k) & Pay Login",
+    description: "Danaher Alight Worklife sign in — manage Danaher Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
+    url: "https://www.www.my-danaher-benefits.com",
     siteName: "Danaher Alight Worklife",
     images: [
       {
-        url: "https://cache-upn.ap.alight.com/upoint/UPoint/cloudCMS/10050/master/Documents/UpointRedesign/LoginBGImages/Danaher_logon_1455x801_3.jpg",
+        // This MUST be a full URL starting with https://
+        url: "https://cache-upn.ap.alight.com/upoint/UPoint/cloudCMS/08353/master/Documents/UpointRedesign/LoginBGImages/image4_name_small.jpg",
         width: 1200,
         height: 630,
-        alt: "Danaher Alight Worklife Login Portal",
+        alt: "Danaher Alight Worklife Login",
       },
     ],
     locale: "en_US",
