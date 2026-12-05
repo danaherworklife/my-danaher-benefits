@@ -8,12 +8,11 @@ export const metadata = {
   openGraph: {
     title: "Danaher Alight Worklife: Benefits, 401(k) & Pay Login",
     description: "Danaher Alight Worklife sign in — manage Danaher Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
-    url: "https://www.www.my-danaher-benefits.com",
+    url: "https://www.my-danaher-benefits.com",
     siteName: "Danaher Alight Worklife",
     images: [
       {
-        // This MUST be a full URL starting with https://
-        url: "https://cache-upn.ap.alight.com/upoint/UPoint/cloudCMS/08353/master/Documents/UpointRedesign/LoginBGImages/image4_name_small.jpg",
+        url: "https://cache-upn.ap.alight.com/upoint/UPoint/cloudCMS/10050/master/Documents/UpointRedesign/LoginBGImages/Danaher_logon_1455x801_3.jpg",
         width: 1200,
         height: 630,
         alt: "Danaher Alight Worklife Login",
@@ -24,8 +23,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alight Worklife Login | Danaher Benefits",
-    description: "Secure login for Danaher employees.",
+    title: "Danaher Alight Worklife: Benefits, 401(k) & Pay Login",
+    description: "Danaher Alight Worklife sign in — manage Danaher Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
     images: ["https://cache-upn.ap.alight.com/upoint/UPoint/cloudCMS/10050/master/Documents/UpointRedesign/LoginBGImages/Danaher_logon_1455x801_3.jpg"],
   },
   robots: {
@@ -42,7 +41,6 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  // EXTREME SCHEMA MARKUP (JSON-LD)
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -85,7 +83,6 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        {/* EXTERNAL FAVICONS */}
         <link rel="icon" type="image/x-icon" href="https://cache-upn.ap.alight.com/upoint/UPoint/UPN-NG/18.323.15-hotfix/al-assets/images/favicons/favicon.ico" />
         <link rel="apple-touch-icon" sizes="180x180" href="https://cache-upn.ap.alight.com/upoint/UPoint/UPN-NG/18.323.15-hotfix/al-assets/images/favicons/apple-touch-icon.png" />
         <link rel="icon" type="image/png" sizes="32x32" href="https://cache-upn.ap.alight.com/upoint/UPoint/UPN-NG/18.323.15-hotfix/al-assets/images/favicons/favicon-32x32.png" />
