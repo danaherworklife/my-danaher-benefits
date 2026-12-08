@@ -1,7 +1,7 @@
 import "../styles.css";
 
 export const metadata = {
-  metadataBase: new URL("https://www.my-danaher-benefits.com"), // MUST be your live domain
+  metadataBase: new URL("https://www.my-danaher-benefits.com"),
   title: "Danaher Alight Worklife: Benefits, 401(k) & Pay Login",
   description: "Danaher Alight Worklife sign in — manage Danaher Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
   
@@ -41,40 +41,18 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://my-danaher-benefits.com/#organization",
-        "name": "Danaher Corporation",
+    const jsonLd = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Danaher Alight Worklife Login Portal",
+        "description": "Secure login for Danaher employees.",
         "url": "https://my-danaher-benefits.com",
-        "logo": "https://cache-upn.ap.alight.com/upoint/UPoint/cloudCMS/10050/master/UCEDocuments/branding/ADS/logo/Danaher_logo_750x188_rgb_300dpi.svg"
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://my-danaher-benefits.com/#website",
-        "url": "https://my-danaher-benefits.com",
-        "name": "Alight Worklife Danaher Login",
-        "publisher": {
-          "@id": "https://my-danaher-benefits.com/#organization"
+        "about": {
+          "@type": "Corporation",
+          "name": "Danaher Corporation",
+          "sameAs": "https://www.danaher.com" 
         }
-      },
-      {
-        "@type": "WebApplication",
-        "name": "Alight Worklife for Danaher",
-        "url": "https://my-danaher-benefits.com",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "All",
-        "description": "Official employee benefits login portal for Danaher Corporation.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
-      }
-    ]
-  };
+      };
 
   return (
     <html lang="en">
